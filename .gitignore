@@ -1,0 +1,14 @@
+# NetBeans / Java build outputs
+/build/
+/dist/
+/out/
+
+# NetBeans private config
+/nbproject/private/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

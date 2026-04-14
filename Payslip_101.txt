@@ -1,0 +1,16 @@
+=====================================
+             PAYSLIP
+=====================================
+Employee ID     : 101
+Name            : Farhan
+Department      : Finance
+Joining Date    : 2025-4-3
+Base Salary      : 2000.0
+Contract Duration: 5 months
+Bonus            : 10000.0
+Tax Rate (%)     : 25.0
+Tax Amount       : 500.0
+-------------------------------------
+Net Salary       : 11500.0
+Generated On     : 01-06-2025
+=====================================
